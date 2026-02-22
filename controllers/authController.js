@@ -37,7 +37,7 @@ class authController {
             
             generateToken(user._id, res)
 
-            res.status(201).json({
+            res.status(200).json({
                 message: 'Успешный вход',
                   user: { id: user._id, email: user.email, username: user.username }
             })
