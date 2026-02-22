@@ -15,6 +15,8 @@ Cinema Backend API
 
     dotenv — управление переменными окружения
 
+    cookie-parser
+
 Установка
 
     Клонируйте репозиторий:
@@ -51,16 +53,18 @@ text
 
 .
 ├── controllers
-│   └── authController.js      # логика регистрации/входа
+│ └── authController.js
 ├── lib
-│   └── utils.js               # генерация JWT и установка cookie
+│ └── utils.js
+│──middleware
+│ └── authMiddleware.js
 ├── models
-│   └── user.model.js          # схема пользователя Mongoose
+│ └── user.model.js
 ├── routes
-│   └── authRouter.js          # маршруты аутентификации
-├── .env                        # переменные окружения (не в git)
+│ └── authRouter.js
+├── .env
 ├── .gitignore
-├── index.js                    # точка входа
+├── index.js
 ├── package.json
 └── README.md
 
